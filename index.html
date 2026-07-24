@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtual Maths Teacher</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>I'm Your Virtual Maths Teacher</h1>
+
+    <div class="upload-image">
+        <div class="inner-upload-image" style="border: 2px dashed #ccc; padding: 20px; cursor: pointer; text-align: center;">
+            <input type="file" accept="image/*" hidden id="file-input">
+            
+            <img src="" alt="Uploaded Image" id="image" style="display:none; margin: 0 auto;" width="200">
+            <img src="plus.svg" alt="add image" id="icon" width="50">
+
+            <span id="label-text">Upload Image</span>
+        </div>
+
+        <button id="solve-btn">Answer</button>
+    </div>
+
+    <div class="output" style="display:none; margin-top: 20px; padding: 20px; border: 1px solid #ddd; background-color: #f9f9f9; border-radius: 8px;">
+        <div id="text" style="line-height: 1.6; font-size: 16px; color: #333;"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
